@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Perpustakaan Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>📚 Sistem Informasi Perpustakaan</h1>
+  <p>Produk UAS – Algoritma & Pemrograman</p>
+</header>
+
+<div class="container">
+
+  <!-- DASHBOARD -->
+  <div class="dashboard">
+    <div class="card">
+      <h2 id="totalJudul">0</h2>
+      <p>Total Judul Buku</p>
+    </div>
+    <div class="card">
+      <h2 id="totalEksemplar">0</h2>
+      <p>Total Semua Buku</p>
+    </div>
+    <div class="card">
+      <h2 id="totalDipinjam">0</h2>
+      <p>Buku Dipinjam</p>
+    </div>
+    <div class="card">
+      <h2 id="sisaStok">0</h2>
+      <p>Sisa Stok Buku</p>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <h3>Tambah Buku</h3>
+    <input type="text" id="judul" placeholder="Judul Buku">
+    <input type="text" id="penulis" placeholder="Penulis">
+    <input type="number" id="stok" placeholder="Stok Buku (min 50)">
+    <button onclick="tambahBuku()">Tambah Buku</button>
+
+    <h3>Nama Peminjam</h3>
+    <input type="text" id="peminjam" placeholder="Nama Peminjam">
+
+    <h3>Daftar Buku</h3>
+    <button onclick="exportBuku()">Export Data Buku ke Excel</button>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Kode</th>
+          <th>Judul</th>
+          <th>Penulis</th>
+          <th>Stok</th>
+          <th>Status</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="tabelBuku"></tbody>
+    </table>
+
+    <h3>Riwayat Peminjaman</h3>
+    <button onclick="exportRiwayat()">Export Riwayat ke Excel</button>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Kode</th>
+          <th>Judul</th>
+          <th>Peminjam</th>
+          <th>Tanggal</th>
+        </tr>
+      </thead>
+      <tbody id="tabelRiwayat"></tbody>
+    </table>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
